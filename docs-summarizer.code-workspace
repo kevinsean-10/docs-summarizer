@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.exclude": {
+			"**/.git": true,
+			"**/__pycache__": true,
+			".vscode": true,
+			"**/~$*.*": true,
+			".DS_Store": true
+		},
+		"editor.tabSize": 4,
+		"editor.formatOnSave": true,
+		"workbench.colorCustomizations": {
+			"titleBar.activeBackground": "#174744"
+		}
+	}
+}
